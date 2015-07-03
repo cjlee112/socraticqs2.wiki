@@ -1,6 +1,6 @@
 Welcome to the socraticqs2 wiki!
 
-# Git workflow we use:
+###  Git workflow we use:
 
 * Every PR correspond to one feature
 * History is preserved, when possible, i.e. no squashing
