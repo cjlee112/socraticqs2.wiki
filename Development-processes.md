@@ -2,14 +2,23 @@ Welcome to the socraticqs2 wiki!
 
 ###  Git workflow we use:
 
+* Right now we use pull requests to add new features 
+* We use Github workflow to code review of PR
 * Every PR correspond to one feature
 * History is preserved, when possible, i.e. no squashing
 * Commit messages are clean and concise, for example, [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit) 
+
+### Pull requests
 
 Sometimes, every next PR is based on previous, due to refactoring nature of work we do have right now.
 In this case put in PR description:
 * PR it relies on 
 * Branch name it relies on
+
+
+### Code quality
+
+We use [Open edX](https://github.com/edx/edx-platform) [Python](https://github.com/edx/edx-platform/wiki/Python-Guidelines) and [Javascript](https://github.com/edx/edx-platform/wiki/Javascript-Guidelines) code style guidelines to unify the code.
 
 Q&A
 
