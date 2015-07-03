@@ -8,7 +8,9 @@ Welcome to the socraticqs2 wiki!
 * History in branch is preserved, when possible, i.e. no squashing
 * Commit messages are clean and concise, for example, [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit) 
 
-### When creating pull requests
+### Pull requests
+
+When open new PR:
 
 * Add clear description
 * Assign reviewers
