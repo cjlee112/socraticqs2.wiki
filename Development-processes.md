@@ -23,9 +23,13 @@ In this case put in PR description:
 
 We use [Open edX](https://github.com/edx/edx-platform) [Python](https://github.com/edx/edx-platform/wiki/Python-Guidelines) and [Javascript](https://github.com/edx/edx-platform/wiki/Javascript-Guidelines) code style guidelines to unify the code.
 
-Q&A
+###Q&A
 
 If we see code improvements, while working on another feature, how should we proceed with fixing them in terms of commits?
 * Yes, do it, but put in the different commits
 * Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
 
+### Tracking
+
+* Scrum board for sprints
+* Kanban board for Product Owner requests.
