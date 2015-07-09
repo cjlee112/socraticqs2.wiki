@@ -14,6 +14,7 @@ When open new PR:
 
 * Add clear description
 * Assign reviewers
+* Add documentation about the PR: description, purpose, how it works. In future we will add docs to docs branch.
 
 Sometimes, next PR is based on previous, may be due to refactoring nature of work.
 In this case put in PR description:
