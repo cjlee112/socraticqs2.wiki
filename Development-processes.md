@@ -53,10 +53,13 @@ If we see code improvements, while working on another feature, how should we pro
 * Task can be moved to In-Progress only if:
     - Agree on base branch
     - Feature branch created with clear feature name
+
 * Task can be moved to On-Review only if:
     - Feature branch are updated with the latest base branch
     - Tests for task are created
     - All tests are passed on task branch
+    - code is documented with regards to Django standard
+    - if something goes against django best practices then rationale is added for this
     - New code passed `pep8` and `pylint` tests
     - Branch must be pushed to origin developer github repo via `git push origin feature_name:feature_name`
     - PR is created to origin:base_branch
