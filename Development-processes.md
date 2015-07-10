@@ -50,4 +50,6 @@ If we see code improvements, while working on another feature, how should we pro
     - Code review completed (or pair-programmed)
     - How-to-Demo verified before presentation to Product Owner
     - Ok from Product Owner
-    - Feature description. 
+    - Deployed to system test environment and passed system tests 
+    - Any build/deployment/configuration changes implemented/documented/communicated 
+    - Relevant documentation/diagrams produced and/or updated 
