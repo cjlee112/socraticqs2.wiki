@@ -36,3 +36,17 @@ If we see code improvements, while working on another feature, how should we pro
 
 * Scrum board for sprints
 * Kanban board for Product Owner requests.
+
+### Tasks workflow
+
+* Every task should be created with clear description and definition of done (DOD)
+* Definition of Done should include clear and concise description, which describes, what should be considered as result of this ticket.
+* DOD should be approved by product owner (PO) and team should understand it correct
+* DOD can include: writing code, coding comments, unit testing, integration testing, release notes, design documents, documentation, deploy to stage, deploy to production, opening a pull request, etc.
+* Example:
+**Unit tests written and green
+Source code committed on server
+Jenkins built version and all tests green
+Code review completed (or pair-programmed)
+How-to-Demo verified before presentation to Product Owner
+Ok from Product Owner
