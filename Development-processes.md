@@ -39,8 +39,34 @@ If we see code improvements, while working on another feature, how should we pro
 
 ### Tasks workflow
 
-* Every task should be created with clear description and definition of done (DOD)
-* Definition of Done should include clear and concise description, which describes, what should be considered as result of this ticket.
+* Idea | Ready-to-do | In progress | On-Review | PR | Done
+* Every task should be created with clear description and Acceptance Criteria (AC)
+* AC should include:
+    - for UI tickets there need to be some schema of the layout of UI
+    - clear and concise description of business task
+    - description of negative and edge cases
+    - steps for demo (given when then)
+
+* Task can be moved to Ready-to-do if:
+    - AC is created and confirmed with customer and developer 
+
+* Task can be moved to In-Progress only if:
+    - Agree on base branch
+    - Feature branch created with clear feature name
+* Task can be moved to On-Review only if:
+    - Feature branch are updated with the latest base branch
+    - Tests for task are created
+    - All tests are passed on task branch
+    - New code passed `pep8` and `pylint` tests
+    - Branch must be pushed to origin developer github repo via `git push origin feature_name:feature_name`
+    - PR is created to origin:base_branch
+
+* Task can be moved to PR only if:
+    - Internal reviewer code review comments are resolved
+    - Internal PR is closed as review passed
+    - PR to upstream:base_branch is created
+
+
 * DOD should be approved by product owner (PO) and team should understand it correct
 * DOD can include: writing code, coding comments, unit testing, integration testing, release notes, design documents, documentation, deploy to stage, deploy to production, opening a pull request, etc.
 * Example:
