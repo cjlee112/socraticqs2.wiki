@@ -12,6 +12,12 @@ Welcome to the socraticqs2 wiki!
 
 When open new PR:
 
+* PR can only be opened against the ticket in Trello
+** feature branch should have clear name based on ticket in Trello
+** If we see code improvements, while working on another feature
+*** New ticket is added to Trello
+*** Fixes should go into separate commits
+*** Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
 * Add clear description
 * Assign reviewers
 * Add documentation related to the PR to our docs.
@@ -28,9 +34,6 @@ We use [Open edX](https://github.com/edx/edx-platform) [Python](https://github.c
 
 ###Q&A
 
-If we see code improvements, while working on another feature, how should we proceed with fixing them in terms of commits?
-* Yes, do it, but put in the different commits
-* Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
 
 ### Tracking
 
@@ -39,16 +42,15 @@ If we see code improvements, while working on another feature, how should we pro
 
 ### Tasks workflow
 
-* Idea | Ready-to-do | In progress | On-Review | PR | Done
-* Every task should be created with clear description and Acceptance Criteria (AC)
-* AC should include:
+* Our Trello board has the following columns: Ideas | Ready for Development | In progress | Ready for Review | Ready for PR | Week <N> Done
+* Every task should be created in Ideas column 
+* Task can be moved to Ready for Development if:
+  - AC is created and confirmed with customer and developer. AC should include:
     - for UI tickets there need to be some schema of the layout of UI
     - clear and concise description of business task
     - description of negative and edge cases
     - steps for demo (given when then)
 
-* Task can be moved to Ready-to-do if:
-    - AC is created and confirmed with customer and developer 
 
 * Task can be moved to In-Progress only if:
     - Agree on base branch
