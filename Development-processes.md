@@ -1,46 +1,10 @@
 Welcome to the socraticqs2 wiki!
 
-###  Git workflow we use:
+# Tracking
 
-* Right now we use pull requests to add new features 
-* We use Github workflow to do code review of PR
-* Every PR correspond to one feature
-* History in branch is preserved, when possible, i.e. no squashing
-* Commit messages are clean and concise, for example, [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit) 
+* Kanban board https://trello.com/b/GcblxRxn/courselets-and-lti
 
-### Pull requests
-
-When open new PR:
-
-* PR can only be opened against the ticket in Trello
-** feature branch should have clear name based on ticket in Trello
-** If we see code improvements, while working on another feature
-*** New ticket is added to Trello
-*** Fixes should go into separate commits
-*** Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
-* Add clear description
-* Assign reviewers
-* Add documentation related to the PR to our docs.
-
-Sometimes, next PR is based on previous, may be due to refactoring nature of work.
-In this case put in PR description:
-* PR it relies on 
-* Branch name it relies on
-
-
-### Code quality
-
-We use [Open edX](https://github.com/edx/edx-platform) [Python](https://github.com/edx/edx-platform/wiki/Python-Guidelines) and [Javascript](https://github.com/edx/edx-platform/wiki/Javascript-Guidelines) code style guidelines to unify the code.
-
-###Q&A
-
-
-### Tracking
-
-* Scrum board for sprints
-* Kanban board for Product Owner requests.
-
-### Tasks workflow
+# Tasks workflow
 
 * Our Trello board has the following columns: Ideas | Ready for Development | In progress | Ready for Review | Ready for PR | Week <N> Done
 * Every task should be created in Ideas column 
@@ -69,4 +33,36 @@ We use [Open edX](https://github.com/edx/edx-platform) [Python](https://github.c
 * Task can be moved to Week <N> Done only if:
  - Reviewer code review comments are resolved
  - PR is merged to master
+
+#  Git workflow we use:
+
+* Right now we use pull requests to add new features 
+* We use Github workflow to do code review of PR
+* Every PR corresponds to one feature
+* History in branch is preserved, when possible, i.e. no squashing
+* Commit messages are clean and concise, for example, [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit) 
+
+# Pull requests
+
+* PR can only be opened against the ticket in Trello
+** feature branch should have clear name based on ticket in Trello
+** If we see code improvements, while working on another feature
+*** New ticket is added to Trello
+*** Fixes should go into separate commits
+*** Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
+* Add clear description
+* Assign reviewers
+* Add documentation related to the PR to our docs.
+
+Sometimes, next PR is based on previous, may be due to refactoring nature of work.
+In this case put in PR description:
+* PR it relies on 
+* Branch name it relies on
+
+
+### Code quality
+
+We use [Open edX](https://github.com/edx/edx-platform) [Python](https://github.com/edx/edx-platform/wiki/Python-Guidelines) and [Javascript](https://github.com/edx/edx-platform/wiki/Javascript-Guidelines) code style guidelines to unify the code.
+
+###Q&A
 
