@@ -21,11 +21,11 @@ As of 13 July 2015
 
 # Alexey
 
-Planned to do:
+**Planned to do:**
 * https://trello.com/c/lrpcZ9rM/45-create-tickets-for-chris-s-requests
 * Think about scalability actions
 
-Done already:
+**Done already:**
 * Reviewed PR https://github.com/cjlee112/socraticqs2/pull/45
 * Reviewed development process https://github.com/cjlee112/socraticqs2/wiki/Development-processes
 * Discussed current situation with server infrastructure
