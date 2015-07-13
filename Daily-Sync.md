@@ -20,3 +20,12 @@ As of 13 July 2015
   * `postgres` [PR](https://github.com/cjlee112/socraticqs2/pull/45) is blocker for fsm refactor [task](https://trello.com/c/h6K1UkxM/168-fsm-refactor-pep8-pylint-add-jsonblobmixin)
 
 # Alexey
+
+Planned to do:
+* https://trello.com/c/lrpcZ9rM/45-create-tickets-for-chris-s-requests
+* Think about scalability actions
+
+Done already:
+* Reviewed PR https://github.com/cjlee112/socraticqs2/pull/45
+* Reviewed development process https://github.com/cjlee112/socraticqs2/wiki/Development-processes
+* Discussed current situation with server infrastructure
