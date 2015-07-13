@@ -9,7 +9,7 @@ As of 13 July 2015
 
 **Planned to do:**
 
-  * I plan to finish documentation review see [ticket](https://trello.com/c/yCJQkxLp/183-review-socraticqs2-documentation-about-fsm)
+  * I plan to finish documentation review - see [ticket](https://trello.com/c/yCJQkxLp/183-review-socraticqs2-documentation-about-fsm)
   * I plan to do rebase on fsm_refactor branch to move this task to Review phase - see [task](https://trello.com/c/h6K1UkxM/168-fsm-refactor-pep8-pylint-add-jsonblobmixin).
   *  I plan to test new PSA version 0.2.12 and create PR with PSA version changing in requirements.
 
