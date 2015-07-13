@@ -5,7 +5,9 @@ As of 13 July 2015
 **Done already:**
 
   * I created [PR](https://github.com/omab/python-social-auth/pull/672) to python-social-auth repo with a bug fix that affects last two version on python-social-auth and our project off course. That fix was merged and have appeared in 0.2.12 version.
-  * Сontinue to review FSM documentation
+  * Start to review FSM documentation
+  * Continue SQL optimization task
+  * Continue refactor task
 
 **Planned to do:**
 
