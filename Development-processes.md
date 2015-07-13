@@ -10,10 +10,10 @@ Welcome to the socraticqs2 wiki!
 * Every task should be created in **Ideas** column 
 * Task can be moved to **Ready for Development** if:
  - Acceptance Criteria is created and confirmed with customer and developer. AC should include:
-   + for UI tickets there need to be some schema of the layout of UI
-   + clear and concise description of business task
-   + description of negative and edge cases
-   + steps for demo (given when then)
+    + for UI tickets there need to be some schema of the layout of UI
+    + clear and concise description of business task
+    + description of negative and edge cases
+    + steps for demo (given when then)
 * Task can be moved to **In Progress** only if:
  - Base branch is agreed between reviewer and developer
  - Feature branch created with clear feature name
