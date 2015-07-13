@@ -47,9 +47,9 @@ Welcome to the socraticqs2 wiki!
 * PR can only be opened against the ticket in Trello
  - feature branch should have clear name based on ticket in Trello
  - If we see code improvements, while working on another feature
-  + New ticket is added to Trello
-  + Fixes should go into separate commits
-  + Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
+    + New ticket is added to Trello
+    + Fixes should go into separate commits
+    + Before push to the remote, rebase these new commits to another branch! That will make possible to do code review even before PR open
 * Add clear description
 * Assign reviewers
 * Add documentation related to the PR to our docs.
