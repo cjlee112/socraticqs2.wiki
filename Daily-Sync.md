@@ -4,8 +4,8 @@ As of 13 July 2015
 
 **Done already:**
 
-    * I have done [Course creation task](https://trello.com/c/W8UDpMpq/186-create-new-course-functionality)
-    * I have one [PostgreSQL documentation task](https://trello.com/c/Mrtja0pi/187-add-postgresql-installation-to-socraticqs2-documentaion)
+  * I have done [Course creation task](https://trello.com/c/W8UDpMpq/186-create-new-course-functionality)
+  * I have one [PostgreSQL documentation task](https://trello.com/c/Mrtja0pi/187-add-postgresql-installation-to-socraticqs2-documentaion)
 
 **Planned to do:**
 
