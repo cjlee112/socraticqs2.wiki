@@ -14,6 +14,7 @@ Welcome to the socraticqs2 wiki!
     + clear and concise description of business task
     + description of negative and edge cases
     + steps for demo (given when then)
+    + what type of documentation should be updated
 * Task can be moved to **In Progress** only if:
  - Base branch is agreed between reviewer and developer
  - Feature branch created with clear feature name
@@ -22,6 +23,7 @@ Welcome to the socraticqs2 wiki!
  - Tests for new code are created
  - All tests are passed on feature branch
  - Code is documented with regards to Django standard
+ - Documentation is created/updated as per AC
  - If something goes against django best practices then rationale is added for this
  - New code passed `pep8` and `pylint` tests
  - Branch is pushed to origin developer github repo via `git push origin feature_name:feature_name`
@@ -29,6 +31,7 @@ Welcome to the socraticqs2 wiki!
 * Task can be moved to **Ready for PR** only if:
  - Internal reviewer code review comments are resolved
  - Internal PR is closed as review passed
+ - Documentation is reviewed and considered а) clear, b) full and c) usefull
  - PR to upstream:base_branch is created
 * Task can be moved to **Week <N> Done** only if:
  - Reviewer code review comments are resolved
