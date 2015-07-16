@@ -8,8 +8,11 @@ Welcome to the socraticqs2 wiki!
 
 * Our Trello board has the following columns: Ideas | Ready for Development | In progress | Ready for Review | Ready for PR | Week <N> Done
 * Every task should be created in **Ideas** column 
+ - each task should link to issues on GitHub https://github.com/cjlee112/socraticqs2/issues
 * Task can be moved to **Ready for Development** if:
- - Acceptance Criteria is created and confirmed with customer and developer. AC should include:
+ - Acceptance Criteria is created and confirmed with customer and developer. 
+    + AC are specified in GitHub issue
+ - AC should include:
     + for UI tickets there need to be some schema of the layout of UI
     + clear and concise description of business task
     + description of negative and edge cases
