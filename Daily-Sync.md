@@ -8,6 +8,7 @@ As of 17 July 2015
   * Finished internal code review [#55](https://github.com/cjlee112/socraticqs2/pull/55)
   * Finished internal code review [#47](https://github.com/cjlee112/socraticqs2/pull/47)
   * Finished internal review [#42](https://github.com/cjlee112/socraticqs2/pull/42)
+  * Reviewed `devintro.rst` for `sqlite` notes
 
 **Planned to do:**
 
