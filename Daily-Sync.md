@@ -22,6 +22,5 @@ As of 17 July 2015
 * Think about scalability actions
 
 **Done already:**
-* Reviewed PR https://github.com/cjlee112/socraticqs2/pull/45
 * Reviewed development process https://github.com/cjlee112/socraticqs2/wiki/Development-processes
-* Discussed current situation with server infrastructure
+* Started read docs http://cjlee112.github.io/socraticqs2/fsm.html
