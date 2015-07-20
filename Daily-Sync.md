@@ -22,5 +22,6 @@ As of 17 July 2015
 * Think about scalability actions
 
 **Done already:**
+* Discussed with Max documentation questions about PSQL and migrations with several branches 
 * Reviewed development process https://github.com/cjlee112/socraticqs2/wiki/Development-processes
 * Started read docs http://cjlee112.github.io/socraticqs2/fsm.html
