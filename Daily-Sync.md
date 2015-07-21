@@ -15,10 +15,11 @@ As of 17 July 2015
 
 **Planned to do:**
 * Review new pull-requests
+* Finish to read docs http://cjlee112.github.io/socraticqs2/fsm.html
 * https://trello.com/c/lrpcZ9rM/45-create-tickets-for-chris-s-requests
 * Think about scalability actions
 
 **Done already:**
-* Discussed with Max documentation questions about PSQL and migrations with several branches 
-* Reviewed development process https://github.com/cjlee112/socraticqs2/wiki/Development-processes
+* Reviewed [PR](https://github.com/cjlee112/socraticqs2/pull/56)
+* Discussed with Max documentation questions about PSQL and migrations with several branches
 * Started read docs http://cjlee112.github.io/socraticqs2/fsm.html
