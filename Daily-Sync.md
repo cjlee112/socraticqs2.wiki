@@ -4,12 +4,13 @@ As of 21 July 2015
 
 **Done already:**
 
-  * Finish [SQL optimization task](https://trello.com/c/PZu0Ehbu/169-fsm-sql-optimization-analyze-and-optimize-querysets)
+  * Finish [fixtures task](https://trello.com/c/4yiC640x/191-investigate-fsm-moving-out-from-fixtures)
+  * Start [DB indexes task](https://trello.com/c/Neg8vRQs/170-fsm-add-db-indexes). Almost finished.
 
 **Planned to do:**
 
-  * I plan to investigate moving FSM modules from fixtures [task on trello](https://trello.com/c/4yiC640x/191-investigate-fsm-moving-out-from-fixtures)
-  * I plan to start [DB indexes task](https://trello.com/c/Neg8vRQs/170-fsm-add-db-indexes)
+  * I plan to finish [DB indexes task](https://trello.com/c/Neg8vRQs/170-fsm-add-db-indexes).
+  * I plan to finish [Manage command task](https://trello.com/c/11ywEZdN/190-django-manage-command-for-deploy-fsm-modules)
 
 
 # Alexey
