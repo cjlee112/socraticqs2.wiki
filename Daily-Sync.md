@@ -16,12 +16,13 @@ As of 21 July 2015
 # Alexey
 
 **Planned to do:**
-* Review new pull-requests
+* Review manage command and fixtures task
+* Review DB indexes task
 * Finish to read docs http://cjlee112.github.io/socraticqs2/fsm.html
 * https://trello.com/c/lrpcZ9rM/45-create-tickets-for-chris-s-requests
 * Think about scalability actions
 
 **Done already:**
-* Reviewed [PR](https://github.com/cjlee112/socraticqs2/pull/56)
-* Discussed with Max documentation questions about PSQL and migrations with several branches
-* Started read docs http://cjlee112.github.io/socraticqs2/fsm.html
+* Reviewed queryset optimization PR
+* Reviewed and discussed FSM investigation task
+* Discused issuу about DB indexes
