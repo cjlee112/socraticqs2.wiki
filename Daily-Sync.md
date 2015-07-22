@@ -4,7 +4,7 @@ As of 21 July 2015
 
 **Done already:**
 
-  * I plan to move on [SQL optimization task](https://trello.com/c/PZu0Ehbu/169-fsm-sql-optimization-analyze-and-optimize-querysets)
+  * Finish [SQL optimization task](https://trello.com/c/PZu0Ehbu/169-fsm-sql-optimization-analyze-and-optimize-querysets)
 
 **Planned to do:**
 
