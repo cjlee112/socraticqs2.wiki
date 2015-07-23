@@ -10,7 +10,7 @@ As of 21 July 2015
 **Planned to do:**
 
   * I plan to finish [DB indexes task](https://trello.com/c/Neg8vRQs/170-fsm-add-db-indexes).
-  * I plan to finish [Manage command task](https://trello.com/c/11ywEZdN/190-django-manage-command-for-deploy-fsm-modules)
+  * I plan to start [Manage command task](https://trello.com/c/11ywEZdN/190-django-manage-command-for-deploy-fsm-modules)
 
 
 # Alexey
