@@ -17,13 +17,12 @@ As of 23 July 2015
 # Alexey
 
 **Planned to do:**
+* To create new PR
 * Review manage command and fixtures task
-* Review DB indexes task
 * Finish to read docs http://cjlee112.github.io/socraticqs2/fsm.html
 * https://trello.com/c/lrpcZ9rM/45-create-tickets-for-chris-s-requests
 * Think about scalability actions
 
 **Done already:**
-* Reviewed queryset optimization PR
-* Reviewed and discussed FSM investigation task
-* Discused issuу about DB indexes
+* Reviewed DB indexes PR
+* Discussed manage command and fabric.
