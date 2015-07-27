@@ -16,11 +16,10 @@ As of 24 July 2015
 
 **Planned to do:**
 * To create new PR
-* Review manage command and fixtures task
+* Review fabric command.
 * Finish to read docs http://cjlee112.github.io/socraticqs2/fsm.html
 * https://trello.com/c/lrpcZ9rM/45-create-tickets-for-chris-s-requests
 * Think about scalability actions
 
 **Done already:**
-* Reviewed DB indexes PR
-* Discussed manage command and fabric.
+* Reviewed manage command for fsm_deploy.
