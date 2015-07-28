@@ -1,14 +1,13 @@
-As of 24 July 2015
+As of 27 July 2015
 
 # Maks
 
 **Done already:**
 
-  * Finish [Manage command](https://trello.com/c/11ywEZdN/190-django-manage-command-for-deploy-fsm-modules) task
+  * Finish [Add fabric tool to project](https://trello.com/c/oenvmmRH/192-add-fabric-tool-to-project) task
 
 **Planned to do:**
 
-  * I plan to finish [Add fabric tool to project](https://trello.com/c/oenvmmRH/192-add-fabric-tool-to-project) task
   * I plan to start [Update documentation to reflex PostgreSQL usage](https://trello.com/c/WlaaLTMP/189-update-documentation-to-reflex-postgresql-usage) task
 
 
