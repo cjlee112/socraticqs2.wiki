@@ -1,11 +1,13 @@
-As of 30 July 2015
+As of 31 July 2015
 
 # Maks
 
 **Done already:**
 
-  * Made changes to Fabric task according to new - improve file creation, add docstring. [Fabric task](https://github.com/cjlee112/socraticqs2/issues/59)
-  * Finish [Update documentation to reflex PostgreSQL usage](https://trello.com/c/WlaaLTMP/189-update-documentation-to-reflex-postgresql-usage) task. Paused due new requirement to Fabric [task](https://trello.com/c/oenvmmRH/192-add-fabric-tool-to-project)
+  * Made changes to Fabric task according to new - improve file creation, add docstring. [Fabric task](https://github.com/cjlee112/socraticqs2/issues/59). And create PR for internal code review.
+  * Finish [Update documentation to reflex PostgreSQL usage](https://trello.com/c/WlaaLTMP/189-update-documentation-to-reflex-postgresql-usage) task. And create PR for internal code review.
+  * Add some instructions to install/config Postgres on Mac OS X. [Issue](https://github.com/cjlee112/socraticqs2/issues/54).
+  * Add three new issues about core app (ct) refactoring.
 
 **Planned to do:**
 
