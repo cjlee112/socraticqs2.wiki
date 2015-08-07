@@ -1,16 +1,12 @@
-As of 6 Aug 2015
+As of 7 Aug 2015
 
 # Maks
 
 **Done already:**
 
-  * Finish to resolve [PR: pep8, pylint, code style and general refactor of fsm application](https://github.com/cjlee112/socraticqs2/pull/56) code review comments.
-  * Start core app testing https://github.com/cjlee112/socraticqs2/issues/60
-    * Implement main tests structure
-    * Add tests for forms
-    * Add tests for generic functions in views.py
-    * Add some tests for PageData
-    * Add test to main_page view
+  * Continue adding tests for views
+  * Add tests for forms
+  * Add basic selenium test suite
 
 
 **Planned to do:**
