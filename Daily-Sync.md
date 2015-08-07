@@ -1,4 +1,4 @@
-As of 31 July 2015
+As of 6 Aug 2015
 
 # Maks
 
