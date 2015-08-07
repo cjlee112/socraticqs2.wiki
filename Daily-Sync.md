@@ -4,15 +4,19 @@ As of 31 July 2015
 
 **Done already:**
 
-  * Made changes to Fabric task according to new - improve file creation, add docstring. [Fabric task](https://github.com/cjlee112/socraticqs2/issues/59). And create PR for internal code review.
-  * Finish [Update documentation to reflex PostgreSQL usage](https://trello.com/c/WlaaLTMP/189-update-documentation-to-reflex-postgresql-usage) task. And create PR for internal code review.
-  * Add some instructions to install/config Postgres on Mac OS X. [Issue](https://github.com/cjlee112/socraticqs2/issues/54).
-  * Add three new issues about core app (ct) refactoring.
+  * Finish to resolve [PR: pep8, pylint, code style and general refactor of fsm application](https://github.com/cjlee112/socraticqs2/pull/56) code review comments.
+  * Start core app testing https://github.com/cjlee112/socraticqs2/issues/60
+    * Implement main tests structure
+    * Add tests for forms
+    * Add tests for generic functions in views.py
+    * Add some tests for PageData
+    * Add test to main_page view
+
 
 **Planned to do:**
 
-  * I plan to finish to resolve [PR: pep8, pylint, code style and general refactor of fsm application](https://github.com/cjlee112/socraticqs2/pull/56) code review comments. 
-
+  * I plan to finish PageData testing
+  * I plan to continue adding tests for views
 
 # Alexey
 
