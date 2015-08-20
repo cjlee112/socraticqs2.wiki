@@ -1,18 +1,14 @@
-As of 7 Aug 2015
+As of 20 Aug 2015
 
 # Maks
 
 **Done already:**
 
-  * Continue adding tests for views
-  * Add tests for forms
-  * Add basic selenium test suite
-
+  * Test coverage of models.py up to 70%
 
 **Planned to do:**
 
-  * I plan to finish PageData testing
-  * I plan to continue adding tests for views
+  * Test coverage of models.py up to 90%
 
 # Alexey
 
