@@ -9,6 +9,7 @@ As of 25 Aug 2015
 **Planned to do:**
 
   * I plan to add selenium tests to emulate user behaviour on site
+  * I plan to add tests for core template tags, utils, wiki plugin, analyse how to test fsm_plugins
 
 # Alexey
 
