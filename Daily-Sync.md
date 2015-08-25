@@ -1,14 +1,14 @@
-As of 20 Aug 2015
+As of 25 Aug 2015
 
 # Maks
 
 **Done already:**
 
-  * Test coverage of models.py up to 70%
+  * Test coverage of models.py up to 92%
 
 **Planned to do:**
 
-  * Test coverage of models.py up to 90%
+  * I plan to add selenium tests to emulate user behaviour on site
 
 # Alexey
 
