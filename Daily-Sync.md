@@ -6,7 +6,7 @@ As of 28 Aug 2015
 
   * Add selenium tests to emulate user behaviour on site
   * Add tests for core template tags, utils, wiki plugin, analyse how to test fsm_plugins
-  * Create new issue on issue tracked about lass_name_dict bug https://github.com/cjlee112/socraticqs2/issues/70
+  * Create new issue on issue tracked about ``klass_name_dict`` bug https://github.com/cjlee112/socraticqs2/issues/70
 
 **Planned to do:**
 
