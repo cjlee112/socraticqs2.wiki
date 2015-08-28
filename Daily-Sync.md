@@ -1,15 +1,17 @@
-As of 25 Aug 2015
+As of 28 Aug 2015
 
 # Maks
 
 **Done already:**
 
-  * Test coverage of models.py up to 92%
+  * Add selenium tests to emulate user behaviour on site
+  * Add tests for core template tags, utils, wiki plugin, analyse how to test fsm_plugins
+  * Create new issue on issue tracked about lass_name_dict bug https://github.com/cjlee112/socraticqs2/issues/70
 
 **Planned to do:**
 
-  * I plan to add selenium tests to emulate user behaviour on site
-  * I plan to add tests for core template tags, utils, wiki plugin, analyse how to test fsm_plugins
+  * I planned to implement integration tests for live(liveteach) and livestudent fsm_plugin
+  * I planned to add proposal about admin pages changes as a Issue on issue tracker
 
 # Alexey
 
