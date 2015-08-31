@@ -1,17 +1,18 @@
-As of 28 Aug 2015
+As of 31 Aug 2015
 
 # Maks
 
 **Done already:**
 
-  * Add selenium tests to emulate user behaviour on site
-  * Add tests for core template tags, utils, wiki plugin, analyse how to test fsm_plugins
-  * Create new issue on issue tracked about ``klass_name_dict`` bug https://github.com/cjlee112/socraticqs2/issues/70
+  * Start to implement integration tests for live(liveteach) and livestudent fsm_plugin
+  * Added draft proposal for admin page customising
+  * Analyse chat issue #71
 
 **Planned to do:**
 
-  * I planned to implement integration tests for live(liveteach) and livestudent fsm_plugin
-  * I planned to add proposal about admin pages changes as a Issue on issue tracker
+  * I planned to finish live/livestudent tests
+  * I planned to create issue about admin proposal
+  * I planned to fix https://github.com/cjlee112/socraticqs2/issues/70 issue
 
 # Alexey
 
