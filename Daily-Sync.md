@@ -13,6 +13,7 @@ As of 08 Sep 2015
 
   * I planned to implement conversion from rst to html on all needed models (Response, Course etc.)
   * I planned to add caching for all md2html template tags
+  * I planned to move trough ct/views.py to find places where we can use caching
 
 # Alexey
 
