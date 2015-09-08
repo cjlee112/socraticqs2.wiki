@@ -1,18 +1,18 @@
-As of 31 Aug 2015
+As of 08 Sep 2015
 
 # Maks
 
 **Done already:**
 
-  * Start to implement integration tests for live(liveteach) and livestudent fsm_plugin
-  * Added draft proposal for admin page customising
-  * Analyse chat issue #71
+  * Implement cache_this decorator for general functions
+  * Implement conversion from rst text to html on ``save`` Lesson model action  
+  * Add caching for md2html template tag for lesson text in all templates
+  * Provide support for devops in CI (testing and deploying project)
 
 **Planned to do:**
 
-  * I planned to finish live/livestudent tests
-  * I planned to create issue about admin proposal
-  * I planned to fix https://github.com/cjlee112/socraticqs2/issues/70 issue
+  * I planned to implement conversion from rst to html on all needed models (Response, Course etc.)
+  * I planned to add caching for all md2html template tags
 
 # Alexey
 
