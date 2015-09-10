@@ -1,19 +1,15 @@
-As of 08 Sep 2015
+As of 10 Sep 2015
 
 # Maks
 
 **Done already:**
 
-  * Implement cache_this decorator for general functions
-  * Implement conversion from rst text to html on ``save`` Lesson model action  
-  * Add caching for md2html template tag for lesson text in all templates
-  * Provide support for devops in CI (testing and deploying project)
+  * Implement DB implementation and file based cache implementation to discuss
 
 **Planned to do:**
 
-  * I planned to implement conversion from rst to html on all needed models (Response, Course etc.)
-  * I planned to add caching for all md2html template tags
   * I planned to move trough ct/views.py to find places where we can use caching
+  * I planned to analyse redirect on login issue
 
 # Alexey
 
