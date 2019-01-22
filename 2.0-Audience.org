@@ -1,5 +1,9 @@
 Courselets will have four distinct types of users that are described below. 
 
 **## Students**
-Students use Courselets to learn new things. There are two types of students called _Captive Student_ and _Independent Student_. The _Captive Student_ is instructed to use Courselets at an educational institution while the _Independent Student_ uses Courselets for personal studies at his own pace. You can read more about the students in [[https://github.com/cjlee112/socraticqs2/wiki/2.1--Captive-Student][Captive Student]] and Independent Student.
+Students use Courselets to learn new things. There are two types of students called _Captive Student_ and _Independent Student_. The _Captive Student_ is instructed to use Courselets at an educational institution while the _Independent Student_ uses Courselets for personal studies at his own pace. You can read more about the students in [[https://github.com/cjlee112/socraticqs2/wiki/2.1--Captive-Student][Captive Student]] and [[https://github.com/cjlee112/socraticqs2/wiki/2.2-Independent-Student][Independent Student]].
+
+**## Teachers**
+Teachers use Courselets to teach. There are two types of teachers called Instructors and Authors. Instructors create courses and use them in classes at an educational institution with their students. Authors can be anyone with a passion for a subject that creates public courses on Courselets. You can read more about teachers in Instructor and TODO - Author.
+
 
