@@ -12,7 +12,7 @@ Teachers use Courselets to teach. There are two types of teachers called Instruc
 
 *** Active Learning Advocates & Decision Makers*
 
-Active Learning Advocates are interested in information about Courselets that can be shared with other faculty at their university. Decision Makers evaluate Courselets for things like partnerships or funding. You can read more about Active Learning Advocates in TODO - Active Learning Advocate and Decision Makers in TODO - Decision Maker.
+Active Learning Advocates are interested in information about Courselets that can be shared with other faculty at their university. Decision Makers evaluate Courselets for things like partnerships or funding. You can read more about Active Learning Advocates in [[https://github.com/cjlee112/socraticqs2/wiki/2.5--Active-Learning-Advocate-(TO-DO)][Active Learning Advocate (TO DO)]] and Decision Makers in [[https://github.com/cjlee112/socraticqs2/wiki/2.6--Decision-Maker][Decision Maker (TO DO)]].
 
 *** Admins*
 
