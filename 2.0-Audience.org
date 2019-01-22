@@ -7,6 +7,6 @@ Students use Courselets to learn new things. There are two types of students cal
 
 *** Teachers*
 
-Teachers use Courselets to teach. There are two types of teachers called Instructors and Authors. Instructors create courses and use them in classes at an educational institution with their students. Authors can be anyone with a passion for a subject that creates public courses on Courselets. You can read more about teachers in Instructor and TODO - Author.
+Teachers use Courselets to teach. There are two types of teachers called Instructors and Authors. Instructors create courses and use them in classes at an educational institution with their students. Authors can be anyone with a passion for a subject that creates public courses on Courselets. You can read more about teachers in [[https://github.com/cjlee112/socraticqs2/wiki/2.3--Instructor][Instructor]] and TODO - Author.
 
 
